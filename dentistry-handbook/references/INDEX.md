@@ -1,0 +1,841 @@
+# Dentistry Handbook 2027: section index
+
+One file per handbook page in `references/handbook/`. Headings listed with line numbers so a file can be read from the right offset. `##` = section, `###` = subsection.
+
+## s00-exam.md: Dental Examination (259 lines)
+
+- L7 Sequence of the examination
+- L17 Complaint (C/O)
+- L27 Dental history (DH)
+- L38 Medical history (MH)
+- L56 Extra-oral examination (E/O)
+  - L70 TMJ and mouth opening
+- L78 Intra-oral examination (I/O)
+- L95 Radiographs
+- L101 Provisional diagnosis and treatment plan
+- L107 Diagnosis and problem list
+  - L125 What belongs on the list
+- L134 Extra-oral and general findings that change care
+- L154 Communication and history-taking
+  - L158 Principles
+  - L174 Taking the medical history
+  - L186 ASA classification and medical red flags
+  - L194 Consent
+- L253 References
+
+## s01-medhx-systemic.md: Medical History: Systemic Conditions (600 lines)
+
+- L7 Cardiovascular conditions
+  - L13 Antiplatelets and anticoagulants
+  - L36 Warfarin and the INR
+  - L67 DOACs and other anticoagulants
+  - L79 Elective care after MI, stent or CABG
+- L91 Heart failure
+- L102 Hypertension
+- L126 Coronary heart disease
+  - L152 Pacemakers and implantable defibrillators
+  - L163 Cardiovascular drug groups (guide table)
+- L181 Respiratory conditions
+  - L183 Asthma
+  - L217 Chronic obstructive pulmonary disease (COPD)
+  - L228 Obstructive sleep apnoea (OSA)
+- L251 Endocrine conditions
+  - L253 Diabetes
+  - L323 SGLT2 inhibitors and GLP-1 receptor agonists before sedation or GA
+  - L331 Thyroid disorders
+  - L340 Adrenal disorders
+- L384 Gastro-oesophageal disorders
+- L399 Bone and calcium disorders
+  - L414 Bisphosphonates and denosumab
+  - L444 Medication-related osteonecrosis of the jaws (MRONJ)
+- L503 Osteonecrosis of the irradiated jaw (ORN)
+- L587 References
+
+## s02-medhx-other.md: Medical History: Other Conditions (643 lines)
+
+- L7 Neurological conditions
+  - L9 Stroke and TIA
+  - L25 Epilepsy
+  - L37 Trigeminal neuralgia (TN)
+- L95 Viral diseases
+  - L97 Hepatitis
+  - L135 HIV
+- L152 Blood disorders
+  - L189 Leukaemia and lymphoma
+  - L198 Anticoagulant and antiplatelet drugs
+- L212 Autoimmune disorders
+  - L216 Systemic lupus erythematosus (SLE)
+  - L220 Rheumatoid arthritis (RA)
+  - L224 Scleroderma
+- L234 Radiotherapy
+  - L242 1. Hyposalivation
+  - L249 2. Radiation caries
+  - L253 3. Osteoradionecrosis (ORN)
+  - L280 Common complaints after radiotherapy
+  - L287 Daily routine after radiotherapy
+  - L297 Long-term dental care
+- L307 Chemotherapy
+  - L321 Before cancer therapy and after stem cell transplant (TG)
+- L326 Immune compromise, kidney failure and obesity (TG 2026)
+  - L328 Immune compromise
+  - L343 Kidney failure (end-stage kidney disease)
+  - L350 Obesity
+- L356 Psychological and psychiatric disorders
+  - L360 Major depression
+  - L364 Bipolar disorder
+  - L368 Schizophrenia
+  - L408 Anxiety, phobia and drug-seeking pts
+- L416 Allergies
+  - L420 Latex
+  - L428 Penicillin allergy
+  - L436 The three allergic reaction patterns
+- L454 Pregnancy
+  - L466 Positioning
+  - L478 Radiography
+  - L486 Drugs in pregnancy and lactation
+- L498 Smoking
+  - L512 Cessation screening
+- L518 Alcohol
+- L528 Drug abuse
+- L539 Special needs dentistry
+  - L547 Consent
+  - L557 Autism spectrum disorder (ASD)
+  - L563 Cerebral palsy
+  - L569 Down syndrome (trisomy 21)
+- L627 References
+
+## s03-emergencies.md: Medical Emergencies (318 lines)
+
+- L7 Principles and preparation
+  - L17 Calling an ambulance (UQ Oral Health Centre procedure)
+- L21 Recognising the emergency
+- L25 Positioning
+- L33 Emergency drugs and equipment
+- L56 Syncope
+- L68 Angina and acute coronary syndrome
+- L79 Cardiac arrest
+- L85 Anaphylaxis
+- L105 Acute asthma
+- L124 Diabetic emergencies
+  - L126 Hypoglycaemia
+  - L143 Hyperglycaemia, DKA and HHS
+- L147 Hyperventilation syndrome
+- L157 Seizures
+- L181 Stroke
+- L187 Misdirected local anaesthetic: facial nerve paralysis
+- L202 Local anaesthetic systemic toxicity (LAST)
+- L214 Other emergencies in the UQ manual
+  - L216 Inhaled or swallowed objects
+  - L226 Eye injuries
+  - L232 Methaemoglobinaemia
+  - L236 Adrenal crisis
+- L240 Evidence gaps on this page
+- L307 References
+
+## s03b-special-needs.md: Special Needs Dentistry (1204 lines)
+
+- L7 Scope of special needs dentistry
+  - L19 The lenses of SND
+  - L25 Aetiology of intellectual disability
+- L29 Comprehensive history taking
+  - L35 Questioning technique
+  - L39 Allergy or adverse drug reaction
+  - L52 Dental history and the effects of the disability
+- L82 Pain assessment when the patient cannot self-report
+- L90 Interdisciplinary care, anxiety and sedation
+  - L92 Dysphagia: who does what
+  - L114 Anxiety management matched to anxiety level
+  - L132 Treatment options toolkit and the move away from routine GA
+  - L138 Indicator of Sedation Need (IOSN)
+  - L146 Definitions of sedation
+  - L155 Modifying factors in the treatment plan
+- L159 Communication in special care dentistry
+  - L163 Hearing impairment
+  - L169 Visual impairment
+  - L182 Aphasia and dysarthria
+  - L211 Autism spectrum disorder (ASD)
+  - L225 Communication principles for intellectual disability
+  - L229 Dementia: communication and challenging behaviour
+- L236 Access to dental care
+  - L244 Bariatric patient care
+  - L248 Domiciliary dental care
+- L254 Consent and capacity
+  - L264 Capacity
+  - L288 Substitute consent in Queensland
+  - L294 When consent is not required
+- L300 Intellectual disability and oral health
+  - L308 Preventive planning
+- L317 TG 18: cognitive disability in dental practice
+  - L321 Risk factors (TG Figure 13.69)
+  - L325 Prevention and home care
+  - L343 Pain when the pt cannot report it
+  - L347 Adjusting the service (TG Figure 13.70)
+  - L353 Consent and capacity (TG 18)
+  - L363 Sedation and safety (TG 18)
+- L369 Dementia
+  - L373 Definition and early signs
+  - L389 Staging: Global Deterioration Scale
+  - L407 Functional dependence and assessment
+  - L413 Types and causes
+  - L421 Dementia subtypes
+  - L432 Management of dementia
+- L456 Parkinson's disease
+- L491 Dental management of the frail elderly
+  - L493 Rational versus ideal care
+  - L504 Applying the SND lenses
+  - L510 Oral health in dementia and Parkinson's disease
+  - L527 Dysphagia and aspiration pneumonia
+  - L533 Gaining cooperation of patient and carers
+  - L539 Daily oral hygiene techniques
+  - L543 Treatment planning by stage of disease
+  - L549 Sedation and general anaesthesia in the elderly
+- L558 Bleeding disorders and haemostasis
+  - L562 Haemostasis and the coagulation cascade
+  - L584 Coagulation tests
+  - L604 Platelet count and bleeding risk
+  - L610 What can go wrong with haemostasis
+  - L614 Haemophilia and von Willebrand disease
+  - L625 Oral management of haemophilia and von Willebrand disease
+  - L631 Dental Bleeding Risk Assessment and Treatment Tool (DeBRATT)
+- L643 Antithrombotic therapy
+  - L645 Why patients take antithrombotics
+  - L651 Antiplatelet agents
+  - L669 Warfarin
+  - L696 Direct oral anticoagulants (DOACs)
+  - L706 Injectable anticoagulants
+- L741 Dental management of patients on antithrombotics
+  - L757 Managing bleeding from the mouth
+- L775 Diabetes mellitus in the dental setting
+  - L781 Glucose homeostasis
+  - L787 Type 1 and type 2 compared
+  - L805 Diagnosis
+  - L817 Acute complications
+  - L831 Chronic complications
+  - L835 Medical management
+- L855 Oral manifestations and periodontal links
+- L873 Dental management of the patient with diabetes
+  - L881 Hypoglycaemia in the dental office
+- L903 Cancer: oral complications and the dentist's role
+  - L907 Treatment modalities
+  - L913 Chemotherapy side effects
+  - L917 Radiation therapy side effects
+  - L923 Osteoradionecrosis (ORN)
+  - L937 The general dentist's role in multidisciplinary care
+- L970 Mental health conditions
+  - L977 Why people with mental illness under-use dental care
+  - L981 Major depressive disorder (MDD)
+  - L1020 Bipolar affective disorder
+  - L1042 Schizophrenia
+  - L1064 Risk factors for poor oral health
+  - L1097 Strategies for approaching oral health
+- L1195 References
+
+## s04-antimicrobials.md: Antimicrobials (291 lines)
+
+- L7 Stewardship and the three types of therapy
+- L24 Adverse effects and hypersensitivity
+  - L28 History for a reported antimicrobial allergy (TG)
+- L58 Antibacterials
+  - L60 Classification and targets
+  - L68 Penicillins
+  - L82 Other classes
+  - L110 Tetracycline restrictions and interactions
+  - L118 Regimens for acute odontogenic infection
+  - L134 Stewardship in odontogenic infection
+  - L145 When TG recommends antibiotics, and when it does not
+- L155 Antifungals
+- L165 Antivirals
+- L171 Classification and indications at a glance
+- L190 Mouthwashes and topical antiseptics
+- L215 Prescribing and supplying
+- L285 References
+
+## s05-oral-medicine.md: Oral Medicine (1053 lines)
+
+- L7 Acute odontogenic infections
+  - L19 Three-tier classification (TG Table 13.19)
+  - L34 Severe features: where they sit and what they threaten
+  - L44 Indications for antibiotics
+  - L62 Localised infection: the dental procedure by source
+  - L78 Spreading infection without severe features: community management
+  - L92 Oral regimens by timing and allergy
+  - L113 Follow-up at 48 to 72 hours and the failure pathway
+  - L119 Spreading infection with severe features: prehospital and hospital management
+  - L133 IV regimens in hospital
+  - L147 IV to oral switch and stopping
+  - L153 Microbiology and why each drug is or is not preferred
+  - L171 Differential diagnoses
+  - L181 Profound immune compromise
+  - L185 Infection after dentoalveolar surgery
+  - L206 Pus, sinus tracts and cellulitis
+  - L214 Acute dental pain and swelling: differential and antibiotic use
+  - L232 Periodontal abscess within the odontogenic spectrum
+  - L240 Dry socket (alveolar osteitis)
+- L255 Oral mucosal disease: assessment and referral
+  - L277 Features suggesting a nonmalignant condition that warrants referral
+- L292 White lesions
+  - L298 Leukoplakia
+  - L320 Oral potentially malignant disorders (OPMD)
+- L326 Red lesions
+  - L330 Erythroplakia
+- L341 Oral lichen planus and lichenoid lesions
+- L363 Other white, tongue and pigmented lesions
+  - L376 Pigmentation
+  - L385 HPV-related lesions
+- L398 Ulcerative conditions
+  - L410 Recurrent aphthous ulcerative disease
+- L433 Viral ulcers and infections
+  - L435 Herpes simplex virus (HSV)
+  - L447 Herpes zoster (shingles)
+  - L457 HFMD, herpangina and syphilis
+- L468 Vesiculobullous disease
+- L484 Fungal infections
+- L517 Hyperplastic lesions
+- L525 Oral cancer
+  - L539 Suspicious features
+  - L549 Other malignancies in the mouth
+  - L553 Treatment and the dentist's role
+  - L557 Oral mucositis
+- L567 Odontogenic tumours
+  - L575 Ameloblastoma
+  - L583 Keratocystic odontogenic tumour (KCOT, odontogenic keratocyst)
+  - L587 Odontoma
+- L600 Jaw cysts
+- L618 Salivary gland disorders
+  - L624 Anatomy, saliva and assessment
+  - L654 Xerostomia and hypofunction
+  - L670 Halitosis
+  - L683 Sialorrhoea and further causes of altered flow
+  - L691 Sjögren syndrome
+  - L708 Sialolithiasis
+  - L747 Mucocoele and ranula
+- L794 Salivary gland infection and inflammation
+  - L800 Acute suppurative sialadenitis
+  - L812 Chronic recurrent sialadenitis
+  - L820 Viral sialadenitis: mumps
+- L826 Non-neoplastic salivary conditions
+- L838 Salivary gland neoplasms
+  - L850 Pleomorphic adenoma
+  - L858 Parotidectomy complications
+  - L868 Canalicular adenoma
+  - L872 Malignant salivary neoplasms
+- L1043 References
+
+## s06-prophylaxis.md: Antibiotic Prophylaxis (167 lines)
+
+- L7 Infective endocarditis: why prophylaxis exists
+  - L19 Why prophylaxis has limited reach
+  - L23 Causative organisms
+- L27 Who needs ABP: the cardiac condition
+- L50 Which procedures need ABP
+- L62 Decision flow
+- L70 Regimens
+- L99 Prosthetic joints and pacemakers: not indications
+- L161 References
+
+## s07-pain.md: Pain Management (440 lines)
+
+- L7 Pain history
+  - L19 Types of pain
+  - L33 Red flags and referral
+- L39 Pulp sensibility and other tests
+  - L59 What the findings suggest
+- L95 Local anaesthetics
+  - L132 Vasoconstrictors
+  - L158 Adverse effects
+  - L164 Additions from the UQ medical emergencies manual
+- L168 Analgesics
+  - L184 Drug classes
+  - L212 NSAID safety checks before prescribing
+  - L228 Adult regimens (TG Sept 2025, amended June 2026)
+  - L257 Children and adolescents
+- L277 Corticosteroids
+- L311 Anxiety management
+- L341 Chronic and non-odontogenic orofacial pain
+- L357 Bruxism and trismus
+- L432 References
+
+## s08-preventive.md: Preventive Dentistry (356 lines)
+
+- L7 Dental caries
+  - L15 The four factors
+  - L29 What tips the balance
+- L35 Caries detection and classification
+  - L47 Sequelae of untreated caries
+  - L51 Methods of detection
+  - L72 Lesion activity
+- L82 Caries risk assessment
+- L121 Management strategies
+  - L131 Restorative versus preventive, children (UQ paediatric manual)
+- L138 Root caries
+- L148 Fluoride
+  - L152 How fluoride works
+  - L156 Fluoride toothpaste by age and risk
+  - L170 Fluorosis
+  - L174 Topical fluoride products
+  - L194 Professional application details
+  - L203 Silver diamine fluoride
+  - L213 CPP-ACP and non-fluoride agents
+  - L219 Rinses and other products (guide list)
+- L232 Halitosis (TG 10)
+- L238 Saliva
+  - L242 Flow rates
+  - L248 Stimulated versus unstimulated saliva
+  - L253 Major salivary glands
+  - L263 Low saliva and caries
+- L271 After head and neck radiotherapy
+- L277 Children
+- L346 References
+
+## s09-restorative.md: Restorative Dentistry (548 lines)
+
+- L7 Non-carious tooth loss
+  - L13 The four patterns compared
+  - L30 Clinical consequences and cervical lesions
+  - L49 Aetiology by pattern
+  - L81 Management of NCTL
+  - L99 Dahl technique
+- L107 Amalgam
+  - L113 Setting reaction and phases
+  - L141 Amalgam use and safety (Queensland Health guideline)
+  - L158 Placing amalgam (UQ clinical manual)
+- L179 Composite resin
+  - L196 Properties
+  - L207 Polymerisation shrinkage
+- L219 Bonding composite
+  - L227 Bonding to enamel
+  - L231 Why dentine is harder
+  - L240 Total-etch technique for dentine
+  - L252 Bonding systems and the UQ protocol
+  - L260 Direct composite protocols (UQ clinical manual)
+- L279 Glass ionomer cements
+  - L296 Setting reaction
+  - L300 Setting time and moisture
+  - L315 Properties
+  - L332 Conditioning and adhesion
+  - L338 GIC with amalgam and composite
+- L349 When to restore: caries intervention thresholds
+  - L362 Radiographic depth and cavitation
+- L374 Choosing a restorative material
+  - L391 Cavity classification (Black)
+- L405 Pulp capping
+  - L407 Infected versus affected dentine
+  - L423 Selective caries removal
+  - L443 Vital pulp therapy
+  - L452 Capping materials
+  - L468 Full pulpotomy as definitive treatment (UQ endodontic manual)
+  - L476 Exposure in trauma and emergencies
+- L535 References
+
+## s10-radiography.md: Radiography (314 lines)
+
+- L7 Radiation biology and protection
+  - L11 How X-rays damage tissue
+  - L25 Dose limits (ARPANSA)
+  - L33 ALARA: protecting patient and staff
+- L49 Choosing the radiograph
+- L55 Bitewing radiographs
+  - L86 Clinical problems that interfere with BW placement
+- L90 Periapical radiographs
+  - L99 Paralleling technique
+  - L109 Bisecting angle technique
+- L135 Localisation: the tube shift technique
+- L149 Panoramic radiography (OPG)
+  - L151 Real and ghost images
+  - L168 Positioning errors
+  - L187 Systematic approach to reading an OPG
+- L201 Radiographic appearance of common findings
+  - L205 Caries
+  - L215 Periapical and pulpal findings
+  - L223 Periodontal bone level
+- L229 Radiographs in endodontics and advanced imaging
+  - L239 CBCT
+- L245 Radiographs before extraction
+- L307 References
+
+## s10b-jaw-lesions.md: Radiology of Jaw Lesions (480 lines)
+
+- L7 Scope, sources and flags
+- L19 Systematic radiographic description
+  - L50 Site and size
+- L66 From pattern to differential
+  - L76 Choosing the next image
+- L82 Localised radiolucent lesions
+  - L88 Inflammatory radiolucencies around the tooth
+  - L102 Pericoronal radiolucencies
+  - L112 Well-defined cysts and cystic lesions
+  - L134 Multilocular radiolucencies
+  - L146 Ill-defined destructive radiolucencies
+- L164 Mixed density lesions
+  - L170 Mixed odontogenic lesions
+  - L190 Fibro-osseous lesions and bone tumours
+- L213 Radiopaque lesions
+- L234 Generalised and multifocal conditions
+  - L244 Bone dysplasias, metabolic and inflammatory disease
+  - L262 Syndromes with jaw and dental findings
+- L278 Developmental anomalies of teeth
+- L299 Sinus pathology
+- L322 Temporomandibular joint pathology
+- L342 Soft tissue opacities and calcifications
+- L376 Defining features quoted in the lecture
+- L473 References
+
+## s11-paediatrics.md: Paediatrics (699 lines)
+
+- L7 Tooth development and eruption
+  - L15 Primary dentition
+  - L36 Permanent dentition
+- L55 Childhood caries
+  - L57 First visit and risk assessment
+  - L81 Radiographs and recall
+  - L97 ECC and severe ECC
+  - L111 Children aged 0 to 3 years
+  - L118 Fluoride in children
+- L155 Primary versus permanent dentition
+  - L172 Restorative materials in primary teeth
+  - L188 Sealants, preventive resin restoration, SMART and strip crowns
+- L199 Dental anomalies
+  - L205 Number
+  - L214 Size
+  - L221 Shape
+  - L241 Structure: enamel
+  - L255 Hypomineralisation and MIH (UQ course manual)
+  - L261 Other developmental findings
+  - L273 Management of hypoplasia and colour defects
+- L284 Stainless steel crowns
+  - L292 Placement
+  - L304 Hall technique and conventional SSC (UQ course manual)
+- L318 Pulp therapy in primary teeth
+  - L324 Indirect and direct pulp capping
+  - L330 Pulpotomy
+  - L339 Pulpotomy case selection and protocol (UQ course manual)
+  - L347 Pulp agents
+  - L362 Pulpectomy
+- L382 Extraction of primary teeth
+  - L393 Odontogenic infection in children (TG Sept 2025)
+- L410 Behaviour management
+  - L429 Building compliance by procedure (UQ course manual)
+- L445 Dental trauma
+  - L449 History and initial assessment
+  - L467 Tooth fractures
+  - L489 Luxation injuries
+  - L515 Primary dentition trauma (IADT 2020 as reproduced in the UQ manual)
+  - L537 Intrusive luxation
+  - L549 Avulsion
+  - L593 Splints
+  - L605 Sensibility testing and recall
+  - L616 Outcomes quoted in the lecture
+- L687 References
+
+## s12-periodontics.md: Periodontics (548 lines)
+
+- L7 Classification at a glance
+- L21 Predisposing factors
+- L45 Modifying factors
+  - L49 Diabetes
+  - L55 Smoking
+  - L61 Hormonal change
+- L70 Periodontal diagnosis
+  - L88 Gingivitis management (TG)
+  - L94 Cross-section: what the terms mean
+  - L100 Recognition cases from the guide
+- L119 Chronic and aggressive periodontitis (historical)
+  - L136 Periodontal risk assessment (Lang and Tonetti)
+  - L144 Staging and grading matrix
+- L150 Periodontal screening and examination
+  - L158 Periodontal screening and recording (PSR)
+  - L164 Full periodontal chart
+  - L179 Furcation and mobility
+  - L194 Radiographs in periodontal diagnosis
+- L204 Health, gingivitis and the reduced periodontium
+  - L225 Gingivitis in the UQ manual and in TG
+  - L235 Non-plaque-induced gingival disease and systemic manifestations
+- L241 Treating periodontitis: the four-step framework
+  - L252 Review, end points and supportive care (UQ course manual)
+  - L267 Supportive periodontal care and risk assessment
+- L273 Drugs in periodontics
+  - L275 Antibiotics
+  - L285 Gingival overgrowth from drugs
+- L299 Acute periodontal conditions
+  - L301 Periodontal abscess
+  - L321 Pericoronitis and pericoronal abscess
+  - L331 Necrotising periodontal disease
+- L354 Gingival recession
+  - L365 Phenotype replaces biotype
+  - L369 Miller classification
+  - L382 EFP-AAP 2018 classification (recession types)
+- L391 Mucogingival therapy
+  - L395 Is a minimum width of keratinised gingiva needed?
+  - L410 Root coverage techniques
+- L433 Periodontal regeneration
+  - L451 Grafts
+  - L456 Guided tissue regeneration
+  - L463 Enamel matrix derivative (Emdogain)
+  - L472 Growth factors and tissue engineering
+- L538 References
+
+## s13-prosthodontics.md: Prosthodontics (911 lines)
+
+- L7 Impression materials
+  - L35 Elastic impression materials and fixed prosthodontic impressions
+- L50 Removable prosthodontics
+  - L56 Patient factors and anatomical areas that affect denture tolerance
+  - L69 Combination syndrome
+  - L77 Retention, stability and support
+  - L87 Complete denture workflow
+  - L105 Record bases, occlusal rims, OVD and freeway space
+  - L122 Jaw relation and tooth setup
+  - L141 Anterior tooth selection and patient type
+  - L158 Aesthetics
+  - L180 Try-in, delivery and patient education
+  - L196 Relines, rebases and repairs
+  - L224 Immediate dentures
+  - L281 Options for a missing central incisor
+  - L297 Partial dentures
+- L438 Fixed prosthodontics
+  - L444 Examination before fixed prosthodontics
+  - L460 Choosing the restoration by remaining tooth structure
+  - L464 Retention, resistance, ferrule and posts
+  - L477 Crown lengthening, biologic width and super-eruption
+  - L485 Occlusal forces and ridge defects
+  - L494 Crown and bridge materials
+  - L524 Cementing versus bonding
+  - L544 Bonding ceramics
+  - L548 Fitting a crown
+  - L552 Bridges
+  - L570 Temporary restorations
+- L576 Temporomandibular disorders
+  - L582 TMJ anatomy
+  - L598 Definition, risk factors and the overload model
+  - L614 Screening and examination
+  - L632 Disc displacement
+  - L647 Imaging, comorbidity and red flags
+  - L653 Management pathway
+  - L680 Occlusal splints
+- L703 Orofacial pain
+  - L709 Pain types and assessment
+  - L738 Trigeminal neuralgia
+  - L778 Other orofacial pain conditions
+  - L789 Headaches that present as orofacial pain
+- L801 Bruxism
+- L821 Trismus
+- L831 Obstructive sleep apnoea
+- L899 References
+
+## s14-endodontics.md: Endodontics (616 lines)
+
+- L7 Tooth anatomy by arch
+  - L49 Pre-operative endodontic assessment
+  - L53 Periapical radiograph
+  - L71 Should the tooth be root treated at all?
+- L77 Pulpal and periapical diagnosis
+  - L81 UQ dual diagnosis
+  - L97 Pre-treatment radiographs
+  - L104 Pain origin and character
+  - L112 How reliable is the patient's localisation and the percussion test?
+- L142 Endodontic emergencies
+  - L146 Presentation by diagnosis
+  - L186 Interim advice for non-dentists (TG)
+  - L196 Pulpectomy technique
+  - L202 Anaesthesia and analgesia in the hot tooth
+  - L219 Necrosis, flare-ups and failing treatment
+- L227 Endodontic management after dental trauma
+- L254 Treatment of immature teeth
+  - L272 Apexogenesis
+  - L286 Apexification (apical barrier technique)
+  - L294 Regenerative endodontics
+  - L304 Pulp capping and bridge materials
+- L315 Endodontic outcomes
+  - L325 Why root canal treatment fails
+  - L342 Retreatment
+  - L348 Outcome terms
+  - L358 Restorative planning after root canal treatment
+- L388 Endo-perio lesions
+  - L396 Classification
+- L418 Cracked teeth
+  - L438 Finding and confirming the crack
+- L452 Vertical root fracture
+- L477 Tooth resorption
+- L502 Bleaching
+- L604 References
+
+## s15-oral-surgery.md: Oral Surgery (872 lines)
+
+- L7 Pre-operative workup and extraction workflow
+- L24 Non-surgical exodontia
+  - L26 Forceps and elevator by tooth
+  - L36 Elevators
+  - L54 Sequence of a simple extraction
+  - L63 Problems during extraction
+  - L85 Management of bone fractures at molar extraction (TG 9.8)
+  - L89 Hypochlorite extrusion injury (TG 9.6)
+  - L93 Post-operative instructions
+  - L122 Dry socket (alveolar osteitis)
+- L132 Bleeding and the medically complex pt
+  - L150 Bleeding during and after extraction (TG 9.3)
+  - L161 Antiresorptives (MRONJ) and irradiated jaws (ORN)
+  - L177 Other modifiers
+- L185 Third molars
+  - L187 Rationale for removal
+  - L195 Classifying the impaction
+  - L223 IAN and lingual nerve risk
+- L247 Surgical exodontia
+  - L249 Flap design
+  - L277 Bone removal and sectioning
+  - L302 Debridement and closure
+- L306 Principles of tissue biopsy
+  - L316 History and examination of the lesion
+  - L325 Indications for biopsy
+  - L349 Contraindications to simple biopsy techniques
+  - L357 Classification and methods
+  - L370 Incisional versus excisional biopsy
+  - L391 Specimen care and processing
+  - L398 Mucosal biopsy checklist
+- L411 Intra-oral swellings
+  - L417 Approach to the pt
+  - L430 Building the differential
+  - L437 Odontogenic infection (lecture view)
+  - L453 Specific swellings in the lecture
+- L471 Jaw cysts and odontogenic tumours: lecture additions
+  - L477 Additional facts on the common cysts
+  - L485 Other cysts and tumours
+  - L503 Central giant cell granuloma
+  - L510 Planning and surgical options for jaw lesions
+- L515 Head injury and the neurosurgical patient
+  - L523 Classification
+  - L527 Skull fractures
+  - L536 Diffuse and focal brain injury
+  - L544 Primary mechanisms
+  - L550 Secondary mechanisms
+  - L566 Glasgow Coma Scale and severity
+  - L588 Mild head injury and concussion
+  - L603 Team roles and stabilisation
+- L612 Maxillofacial trauma
+  - L614 Approach to the pt
+  - L631 TG assessment, referral and timing
+  - L643 Fracture types
+  - L647 Fixation
+  - L660 Mandibular fractures
+  - L670 Midface fractures
+  - L676 Orbital fractures
+  - L688 Base of skull and panfacial injury
+- L693 Nausea, fluids, shock and transfusion
+  - L697 Nausea and vomiting
+  - L725 Fluid, electrolyte and acid-base balance
+  - L737 Metabolic response to injury
+  - L741 Shock
+  - L749 Blood products and pre-transfusion testing
+- L858 References
+
+## s16-orthodontics.md: Orthodontics (476 lines)
+
+- L7 Malocclusion classification
+  - L23 Subdivision
+  - L27 Worked cases
+- L42 Crossbite and openbite
+  - L44 Crossbite
+  - L59 Openbite
+- L68 Development of the dentition
+  - L70 Primary dentition: spacing and molar relationship
+  - L86 Space for the permanent teeth
+  - L95 Ugly duckling stage
+- L105 Removable appliances
+  - L123 Bite planes
+  - L132 What a removable appliance can do
+- L149 Treating Class II
+  - L166 Interceptive treatment
+  - L170 Growth modification
+  - L201 Orthodontic camouflage
+  - L214 Orthognathic surgery
+- L230 Treating Class III
+  - L238 Pseudo Class III
+- L255 Treating crossbites
+  - L257 Anterior crossbite
+  - L276 Posterior crossbite
+- L286 Ectopic and impacted teeth
+  - L292 Early warning signs
+  - L303 Localisation: parallax and the SLOB rule
+  - L315 Management
+- L356 UQ orthodontic clinic: triage, records and consent
+  - L366 Records required before active treatment
+  - L374 Treatment duration and visits
+- L390 Referral and timing summary
+- L471 References
+
+## s17-implants.md: Implant Dentistry (474 lines)
+
+- L7 Dental implants and their components
+  - L15 Two-stage sequence
+  - L32 Implant types
+- L42 Materials
+- L56 Osseointegration
+  - L62 Primary and secondary stability
+  - L72 Bone density
+- L82 Safe implant positions
+- L100 Treatment planning and case selection
+  - L106 Information to gather
+  - L128 Where implants are most needed
+  - L137 Implant size, number and splinting
+  - L148 SAC classification and guides
+- L162 Site assessment
+- L187 Risk assessment and contraindications
+  - L197 Bisphosphonate and antiresorptive history (AAOMS 2022)
+  - L207 Infection after implant placement (TG)
+  - L211 Evidence quoted in the lecture
+- L222 Placement timing after extraction
+- L243 Loading protocols
+- L255 Bone augmentation and sinus procedures
+- L263 Restorations: retention, abutments and torque
+- L286 Survival and success
+- L294 Implant complications
+  - L298 Reported technical complication rates
+  - L315 Fractured or loosened screws
+  - L325 Failing versus failed implant
+  - L333 Other maintenance complications
+- L360 Peri-implant tissues and disease
+  - L368 Case definitions (2017 framework)
+  - L387 Assessment
+  - L396 Management
+- L464 References
+
+## s18-anatomy.md: Anatomy (400 lines)
+
+- L7 Scope and reliability
+- L25 Embryology
+  - L27 Pharyngeal arches
+  - L46 Tongue development
+  - L57 Clefts
+- L65 Oral epithelium
+  - L67 Types by site
+  - L89 Lingual papillae and dorsum
+- L106 Muscles of mastication
+- L128 Innervation of the teeth and tongue
+  - L130 Teeth and gingivae
+  - L149 Anaesthetic implications of the supply map
+- L161 Trigeminal nerve (V)
+  - L175 Maxillary division (V2)
+  - L182 Mandibular division (V3)
+- L195 Paranasal sinuses
+  - L211 Maxillary sinus and the posterior maxilla
+- L227 Fascial spaces
+  - L245 Severity and spread
+  - L255 Features that mean severe spread (TG)
+  - L267 Pus pointing: sinus tract and fistula
+  - L273 Cellulitis and Ludwig's angina
+- L283 Arterial supply
+  - L292 Maxillary artery in three parts
+- L307 Lymph nodes
+- L331 Anatomy in UQ clinical manuals
+- L393 References
+
+## s19-materials.md: Dental Materials (179 lines)
+
+- L7 Scope and reliability
+- L15 Preventive materials
+- L32 Restorative materials
+  - L34 Restorative and bonding materials compared
+- L59 Endodontic materials
+- L90 Prosthodontic materials
+- L119 Oral surgery materials
+- L172 References
+
