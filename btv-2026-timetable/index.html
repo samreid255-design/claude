@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Valley 2026 timetable</title>
+<meta name="claude:search" content="A personal festival timetable of 18 picked acts across four days and two stages, the Valley Stage and the Dance Dome. Each day lists sets in order with times and a bar showing where the set sits in the day from midday to 3 am, with clashes and tight stage changes flagged. Like a festival clashfinder or lineup planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8ef,#12101f);--ink:light-dark(#1c1530,#f4efff);--mute:light-dark(#5d5470,#b6acd0);--card:light-dark(#ffffff,#1d1a30);--line:light-dark(#eadfd0,#2e2a47);--hero:#2a1b52;--sun:#ff8a3d;--mint:#7fe3c0;--dome:#b18cff;--valley:#ffb547;--clash:#ff5d6c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+header{background:linear-gradient(180deg,var(--hero) 0%,#5a2a6e 60%,#c2475a 100%);color:#fff;padding:28px 16px 22px}
+header div,main,nav div{max-width:820px;margin:0 auto}
+header p{margin:4px 0 0;color:#ffe3cf}
+h1{font-size:clamp(32px,8vw,48px);font-weight:800}
+.sum{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.sum span{background:rgba(255,255,255,.14);border-radius:99px;padding:6px 12px;font-size:14px}
+.sum b{color:var(--mint)}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav div{display:flex;gap:6px;overflow-x:auto;padding:10px 16px}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;padding:10px 16px;border-radius:99px;background:var(--card);border:1px solid var(--line);min-height:44px}
+nav a:focus-visible{outline:3px solid var(--sun)}
+main{padding:8px 16px 40px}
+section{padding-top:24px}
+h2{font-size:30px;display:flex;align-items:baseline;gap:10px}
+h2 small{font:600 14px Inter,sans-serif;color:var(--mute)}
+.axis{position:relative;height:18px;font-size:13px;color:var(--mute);margin:12px 15px 4px}.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+.act{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:8px}
+.act.x{border-color:var(--clash);box-shadow:inset 4px 0 0 var(--clash)}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.nm{font-weight:600;font-size:17px}
+.tm{color:var(--mute);font-size:15px;font-variant-numeric:tabular-nums}
+.st{font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;color:#1c1530}
+.track{position:relative;height:8px;background:var(--line);border-radius:4px;margin-top:10px}
+.track i{position:absolute;top:0;bottom:0;border-radius:4px}
+.note{font-size:14px;margin-top:8px;color:var(--clash);font-weight:600}
+.note.t{color:var(--sun)}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:22px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px;background:var(--c)}
+footer{max-width:820px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Beyond the Valley 2026</h1>
+<p>My timetable · 18 acts · Valley Stage and Dance Dome</p>
+<div class="sum" id="sum"></div>
+</div></header>
+<nav><div id="nav"></div></nav>
+<main id="main"></main>
+<footer>Taken from the My Timetable list in the Untitled Group app (screen recording, 15 December 2026). Sets after midnight are listed under the night they belong to, as the app does. Check the app on the day for set-time changes.</footer>
+<script>
+{
+const S={V:['Valley Stage','var(--valley)'],D:['Dance Dome','var(--dome)']};
+// times in minutes from midnight of the festival day; past midnight runs over 1440
+const h=s=>{const[a,b]=s.split(':').map(Number);return a*60+b};
+const days=[
+ ['Monday',[['Lexï','13:00','14:00','D'],['KI/KI','19:30','22:30','D']]],
+ ['Tuesday',[['WOLTERS','21:00','22:30','D'],['Disco Lines','22:45','23:45','V'],['Odd Mob','24:00','25:30','D'],['MCR-T B2B Partiboi69','24:00','25:30','V'],['SPFDJ','25:30','27:00','D']]],
+ ['Wednesday',[['Rum Jungle','17:15','18:00','V'],['Ocean Alley','20:00','21:00','V'],['Boys Noize','21:30','22:30','V'],['Hannah Laing','22:30','24:00','D'],['Anetha','24:00','25:30','D'],['Funk Tribu','25:30','27:00','D']]],
+ ['Thursday',[['CRŸBABY','15:00','16:00','D'],['The Jungle Giants','17:30','18:30','V'],['The Veronicas','20:30','21:20','V'],['Black Eyed Peas','22:00','23:00','V'],['John Summit','23:59','26:00','V']]]
+];
+const A=h('12:00'),Z=h('27:00');
+const fmt=m=>{m%=1440;let H=Math.floor(m/60),M=m%60,p=H<12?'am':'pm';H=H%12||12;return H+(M?':'+String(M).padStart(2,'0'):'')+' '+p};
+const esc=t=>t.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let clashes=0,tight=0;
+const html=days.map(([d,list])=>{
+ const acts=list.map(([n,s,e,st])=>({n,s:h(s),e:h(e),st,notes:[]}));
+ acts.forEach((a,i)=>acts.forEach((b,j)=>{
+  if(i===j)return;
+  if(a.s<b.e&&b.s<a.e){a.notes.push(['x','Clashes with '+b.n]);}
+  else if(a.st!==b.st&&b.s>=a.e&&b.s-a.e<=15){a.notes.push(['t',(b.s-a.e?b.s-a.e+' min':'No')+' changeover to '+b.n+' at '+S[b.st][0]]);}
+ }));
+ acts.forEach(a=>{if(a.notes.some(n=>n[0]==='x'))clashes++;tight+=a.notes.filter(n=>n[0]==='t').length});
+ const id=d.toLowerCase();
+ return `<section id="${id}"><h2>${d}<small>${acts.length} ${acts.length>1?'sets':'set'}</small></h2>
+ <div class="axis"><span style="left:0">12 pm</span><span style="left:40%">6 pm</span><span style="left:80%">12 am</span><span style="left:100%">3 am</span></div>
+ ${acts.map(a=>{const x=a.notes.some(n=>n[0]==='x');return `<div class="act${x?' x':''}">
+  <div class="top"><span class="nm">${esc(a.n)}</span><span class="st" style="background:${S[a.st][1]}">${S[a.st][0]}</span></div>
+  <div class="tm">${fmt(a.s)} – ${fmt(a.e)} · ${a.e-a.s} min</div>
+  <div class="track"><i style="left:${(a.s-A)/(Z-A)*100}%;width:${(a.e-a.s)/(Z-A)*100}%;background:${x?'var(--clash)':S[a.st][1]}"></i></div>
+  ${a.notes.map(([k,t])=>`<div class="note ${k}">${esc(t)}</div>`).join('')}
+ </div>`}).join('')}</section>`;
+}).join('');
+document.getElementById('main').innerHTML=html+`<div class="key"><span style="--c:var(--valley)">Valley Stage</span><span style="--c:var(--dome)">Dance Dome</span><span style="--c:var(--clash)">Clash</span></div>`;
+document.getElementById('nav').innerHTML=days.map(([d,l])=>`<a href="#${d.toLowerCase()}">${d.slice(0,3)} · ${l.length}</a>`).join('');
+document.getElementById('sum').innerHTML=`<span><b>18</b> acts</span><span><b>4</b> days</span><span><b>${clashes/2}</b> clash</span><span><b>${tight}</b> tight stage changes</span>`;
+}
+</script>
+</body>
+</html>
