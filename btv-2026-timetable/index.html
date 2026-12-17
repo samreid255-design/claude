@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beyond the Valley 2026 timetable</title>
-<meta name="claude:search" content="A personal festival timetable of 18 picked acts across four days and two stages, the Valley Stage and the Dance Dome. Each day lists sets in order with times and a bar showing where the set sits in the day from midday to 3 am, with clashes and tight stage changes flagged. Includes a calendar subscription link for Apple Calendar. Like a festival clashfinder or lineup planner.">
+<meta name="claude:search" content="A personal festival timetable of 20 picked acts across four days and two stages, the Valley Stage and the Dance Dome. Each day lists sets in order with times and a bar showing where the set sits in the day from midday to 3 am, with clashes and tight stage changes flagged. Includes a calendar subscription link for Apple Calendar. Like a festival clashfinder or lineup planner.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -48,9 +48,9 @@ footer{max-width:820px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:va
 <body>
 <header><div>
 <h1>Beyond the Valley 2026</h1>
-<p>My timetable · 18 acts · Valley Stage and Dance Dome</p>
+<p>My timetable · 20 acts · Valley Stage and Dance Dome</p>
 <div class="sum" id="sum"></div>
-<div class="cal"><b>Add to Apple Calendar</b><p>Copy this link, paste it into Safari on your iPhone and tap Subscribe. All 18 sets are added, each with a 15-minute alert.</p><code id="u">webcal://raw.githubusercontent.com/samreid255-design/claude/claude/tender-ritchie-ccsony/btv-2026-timetable/btv-2026.ics</code><button id="cp" type="button">Copy link</button></div>
+<div class="cal"><b>Add to Apple Calendar</b><p>Copy this link, paste it into Safari on your iPhone and tap Subscribe. All 20 sets are added, each with a 15-minute alert.</p><code id="u">webcal://raw.githubusercontent.com/samreid255-design/claude/claude/tender-ritchie-ccsony/btv-2026-timetable/btv-2026.ics</code><button id="cp" type="button">Copy link</button></div>
 </div></header>
 <nav><div id="nav"></div></nav>
 <main id="main"></main>
@@ -63,7 +63,7 @@ const h=s=>{const[a,b]=s.split(':').map(Number);return a*60+b};
 const days=[
  ['Monday',[['Lexï','13:00','14:00','D'],['KI/KI','19:30','22:30','D']]],
  ['Tuesday',[['WOLTERS','21:00','22:30','D'],['Disco Lines','22:45','23:45','V'],['Odd Mob','24:00','25:30','D'],['MCR-T B2B Partiboi69','24:00','25:30','V'],['SPFDJ','25:30','27:00','D']]],
- ['Wednesday',[['Rum Jungle','17:15','18:00','V'],['Ocean Alley','20:00','21:00','V'],['Boys Noize','21:30','22:30','V'],['Hannah Laing','22:30','24:00','D'],['Anetha','24:00','25:30','D'],['Funk Tribu','25:30','27:00','D']]],
+ ['Wednesday',[['Benwal','15:00','16:30','D'],['Kyle Starkey','16:30','18:00','D'],['Rum Jungle','17:15','18:00','V'],['Ocean Alley','20:00','21:00','V'],['Boys Noize','21:30','22:30','V'],['Hannah Laing','22:30','24:00','D'],['Anetha','24:00','25:30','D'],['Funk Tribu','25:30','27:00','D']]],
  ['Thursday',[['CRŸBABY','15:00','16:00','D'],['The Jungle Giants','17:30','18:30','V'],['The Veronicas','20:30','21:20','V'],['Black Eyed Peas','22:00','23:00','V'],['John Summit','23:59','26:00','V']]]
 ];
 const A=h('12:00'),Z=h('27:00');
@@ -91,7 +91,7 @@ const html=days.map(([d,list])=>{
 document.getElementById('main').innerHTML=html+`<div class="key"><span style="--c:var(--valley)">Valley Stage</span><span style="--c:var(--dome)">Dance Dome</span><span style="--c:var(--clash)">Clash</span></div>`;
 document.getElementById('nav').innerHTML=days.map(([d,l])=>`<a href="#${d.toLowerCase()}">${d.slice(0,3)} · ${l.length}</a>`).join('');
 const cp=document.getElementById('cp');cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('u').textContent);cp.textContent='Copied'}catch(e){cp.textContent='Press and hold the link to copy'}});
-document.getElementById('sum').innerHTML=`<span><b>18</b> acts</span><span><b>4</b> days</span><span><b>${clashes/2}</b> clash</span><span><b>${tight}</b> tight stage changes</span>`;
+document.getElementById('sum').innerHTML=`<span><b>20</b> acts</span><span><b>4</b> days</span><span><b>${clashes/2}</b> clash${clashes/2===1?'':'es'}</span><span><b>${tight}</b> tight stage changes</span>`;
 }
 </script>
 </body>
